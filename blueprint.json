@@ -3200,8 +3200,6 @@
                     "filter": false
                 }
             ]
-        },
-        "zone": "us2.make.com",
-        "notes": []
+        }
     }
 }
