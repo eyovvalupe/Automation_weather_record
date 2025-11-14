@@ -7,11 +7,9 @@ This Make.com automation scenario records the current weather, logs it to Google
 
 <br/>
 
-**Organization:** Majestik Magik 
+**Author:** eyovvalupe  
 
-**Author:** Amos0312  
-
-**Email:** amosmiller0312@gmail.com  
+**Email:** jakewoodall002@gmail.com
 
 <p align="center"> <img src="./images/weather_record.jpg" alt="workflow" /> </p>
 
